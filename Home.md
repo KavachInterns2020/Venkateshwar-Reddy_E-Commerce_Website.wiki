@@ -3,19 +3,19 @@ An eCommerce website is an information technology method in which trader, busine
 
 ## Available Features
 * ### Browse and Select products
-      Customers can search and select the products based on their requirements.
+   Customers can search and select the products based on their requirements.
 * ### On-site search filters
-      Ability to reduce the results of a search results page to a smaller assortment (e.g., colors or sizes of shoes).
+   Ability to reduce the results of a search results page to a smaller assortment (e.g., colors or sizes of shoes).
 * ### Persistent/saved shopping cart
-      Preserving items that consumers have added to their cart for at least seven days.
+   Preserving items that consumers have added to their cart for at least seven days.
 * ### Recommendation section
-      A section under the product consisting of related products.
+   A section under the product consisting of related products.
 
 ## Additional Desired Features
 * ### Live chat accessibility
-      Options like click-to-call, click-to-chat can be included for any issues.
+   Options like click-to-call, click-to-chat can be included for any issues.
 * ### Price Comparison
-      Comparison of price from other online retailers.
+   Comparison of price from other online retailers.
 * ### Reviews
-      Reviews can be collected from customers for the product as rating based on different functionalities.
+   Reviews can be collected from customers for the product as rating based on different functionalities.
       
