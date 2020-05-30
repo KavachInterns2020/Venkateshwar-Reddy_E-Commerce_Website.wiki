@@ -17,5 +17,5 @@ An eCommerce website is an information technology method in which trader, busine
 * ### Price Comparison
    Comparison of price from other online retailers.
 * ### Reviews
-   Reviews can be collected from customers for the product as rating based on different functionalities.
+   Reviews can be collected from customers for the product as rating, based on different functionalities.
       
